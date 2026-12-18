@@ -1,0 +1,1 @@
+## Hello, this the creation of the page 2 of the wiki
